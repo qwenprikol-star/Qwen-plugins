@@ -1,0 +1,2 @@
+# Qwen-plugins
+Плагины qwen
